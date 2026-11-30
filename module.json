@@ -16,10 +16,10 @@
   "url": "https://github.com/nschoenwald/niks-picky-adventurer",
   "bugs": "https://github.com/nschoenwald/niks-picky-adventurer/issues",
   "changelog": "https://github.com/nschoenwald/niks-picky-adventurer/blob/main/CHANGELOG.md",
-  "version": "14.0.0",
+  "version": "14.0.1",
   "compatibility": {
     "minimum": "13",
-    "verified": "14"
+    "verified": "14.371"
   },
   "esmodules": [
     "src/niks-picky-adventurer.js"
