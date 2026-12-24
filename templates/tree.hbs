@@ -1,0 +1,8 @@
+<div class="tab scrollable {{tab.cssClass}}" data-tab="{{tab.id}}" data-group="{{tab.group}}">
+  {{#each nodes}}
+  {{> "modules/niks-picky-adventurer/templates/tree-node.hbs" this expanded=true expandFolders=../expanded}}
+  {{else}}
+  <p class="hint">{{localize emptyLabel}}</p>
+  {{/each}}
+  {{#if nodes.length}}<p class="hint no-matches" hidden>{{localize "PICKER.noMatches"}}</p>{{/if}}
+</div>

@@ -1,6 +1,13 @@
 {
   "PICKER": {
-    "label": "Picker",
+    "title": "Pick documents: {adventure}",
+    "search": "Search documents and folders",
+    "noMatches": "Nothing in this tab matches your search.",
+    "selectFolder": "Select everything in {name}",
+    "requiredFolder": "Will be created, because something you picked is in this folder.",
+    "status": "Selected: {create} to create, {update} to update",
+    "skipped": "Your world changed while you were picking documents. Skipped: {count}",
+    "unnamed": "(unnamed)",
     "TABS": {
       "create": "Create",
       "createEmpty": "There are no documents to create.",
@@ -8,8 +15,10 @@
       "updateEmpty": "There are no documents to update."
     },
     "ACTIONS": {
-      "addAll": "Add All",
-      "removeAll": "Remove All"
+      "selectAll": "Select everything shown in this tab",
+      "selectNone": "Unselect everything shown in this tab",
+      "expandAll": "Expand all folders",
+      "collapseAll": "Collapse all folders"
     }
   }
 }

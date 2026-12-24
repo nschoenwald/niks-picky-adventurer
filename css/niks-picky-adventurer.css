@@ -1,14 +1,97 @@
-.niks-picky-adventurer .tab .document-type-controls {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  justify-content: flex-end;
-  align-items: center;
-}
-.niks-picky-adventurer .tab .document-type-controls button.icon {
-  flex: 0 0 24px;
-  height: 24px;
-  padding: 0;
-  font-size: var(--font-size-12);
-  line-height: 24px;
+.niks-picky-adventurer {
+  .picker-tools {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+
+    input {
+      flex: 1;
+    }
+
+    button.icon {
+      flex: 0 0 var(--input-height);
+    }
+  }
+
+  .tab.active {
+    flex: 1;
+    min-height: 0;
+  }
+
+  details > .contents {
+    margin-inline-start: 0.45rem;
+    padding-inline-start: 0.9rem;
+    border-inline-start: 1px solid rgb(from currentcolor r g b / 0.25);
+  }
+
+  summary,
+  .entry {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 1.6rem;
+    padding-inline: 0.25rem;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      background: rgb(from currentcolor r g b / 0.08);
+    }
+
+    input[type="checkbox"] {
+      flex: none;
+      margin: 0;
+    }
+
+    .name {
+      flex: 1;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+  }
+
+  /* Line up with the checkboxes of folders, which have a toggle before them */
+  .entry {
+    padding-inline-start: 1.35rem;
+  }
+
+  summary {
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    .toggle {
+      width: 0.75rem;
+      font-size: 0.7em;
+      text-align: center;
+      transition: rotate 150ms;
+    }
+
+    .count {
+      font-size: var(--font-size-12);
+      opacity: 0.75;
+    }
+  }
+
+  details[open] > summary > .toggle {
+    rotate: 90deg;
+  }
+
+  .tab > details > summary > :is(.name, .count) {
+    font-weight: bold;
+  }
+
+  .form-footer {
+    align-items: center;
+
+    .picker-status {
+      flex: 1;
+    }
+
+    button {
+      flex: none;
+    }
+  }
 }

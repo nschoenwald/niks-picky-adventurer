@@ -1,0 +1,20 @@
+<details {{#if expanded}}open{{/if}}>
+  <summary>
+    <i class="toggle fa-solid fa-chevron-right" inert></i>
+    <input type="checkbox" aria-label="{{localize "PICKER.selectFolder" name=name}}">
+    <i class="{{#if icon}}{{icon}}{{else}}fa-solid fa-folder{{/if}} fa-fw" inert></i>
+    <span class="name">{{name}}</span>
+    <span class="count">{{count}}</span>
+  </summary>
+  <div class="contents">
+    {{#each children}}
+    {{> "modules/niks-picky-adventurer/templates/tree-node.hbs" this expanded=../expandFolders expandFolders=../expandFolders}}
+    {{/each}}
+    {{#each entries}}
+    <label class="entry">
+      <input type="checkbox" data-key="{{key}}">
+      <span class="name">{{name}}</span>
+    </label>
+    {{/each}}
+  </div>
+</details>

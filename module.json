@@ -16,10 +16,19 @@
   "url": "https://github.com/nschoenwald/niks-picky-adventurer",
   "bugs": "https://github.com/nschoenwald/niks-picky-adventurer/issues",
   "changelog": "https://github.com/nschoenwald/niks-picky-adventurer/blob/main/CHANGELOG.md",
-  "version": "14.0.1",
+  "version": "14.1.0",
   "compatibility": {
-    "minimum": "13",
+    "minimum": "14.371",
     "verified": "14.371"
+  },
+  "relationships": {
+    "conflicts": [
+      {
+        "id": "pickyadventurer",
+        "type": "module",
+        "reason": "Nik's Picky Adventurer replaces it. With both active, two windows open for every import."
+      }
+    ]
   },
   "esmodules": [
     "src/niks-picky-adventurer.js"
